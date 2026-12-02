@@ -1,0 +1,643 @@
+{
+	"scene": {
+		"version": 1,
+		"assets": {
+			"renders": [
+				{
+					"name": "Object_0",
+					"index": 0,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 464,
+					"triangles": 272,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1,
+						"TEXCOORD_1": 1,
+						"TEXCOORD_2": 1,
+						"TEXCOORD_3": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_1",
+					"index": 1,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 2392,
+					"triangles": 1328,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1,
+						"TEXCOORD_1": 1,
+						"TEXCOORD_2": 1,
+						"TEXCOORD_3": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_2",
+					"index": 2,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 36280,
+					"triangles": 35834,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1,
+						"TEXCOORD_1": 1,
+						"TEXCOORD_2": 1,
+						"TEXCOORD_3": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_3",
+					"index": 3,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 6687,
+					"triangles": 4100,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1,
+						"TEXCOORD_1": 1,
+						"TEXCOORD_2": 1,
+						"TEXCOORD_3": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_4",
+					"index": 4,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 1156,
+					"triangles": 964,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1,
+						"TEXCOORD_1": 1,
+						"TEXCOORD_2": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_5",
+					"index": 5,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 8190,
+					"triangles": 12516,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_6",
+					"index": 6,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 344,
+					"triangles": 214,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1,
+						"TEXCOORD_1": 1,
+						"TEXCOORD_2": 1,
+						"TEXCOORD_3": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_7",
+					"index": 7,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 36776,
+					"triangles": 31704,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1,
+						"TEXCOORD_1": 1,
+						"TEXCOORD_2": 1,
+						"TEXCOORD_3": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_8",
+					"index": 8,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 65532,
+					"triangles": 30574,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1,
+						"TEXCOORD_1": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_9",
+					"index": 9,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 52181,
+					"triangles": 32276,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1,
+						"TEXCOORD_1": 1
+					},
+					"meshCompression": ""
+				},
+				{
+					"name": "Object_10",
+					"index": 10,
+					"meshes": 1,
+					"skinned": false,
+					"vertices": 10097,
+					"triangles": 11376,
+					"attributes": {
+						"POSITION": 1,
+						"NORMAL": 1,
+						"TEXCOORD_0": 1,
+						"TEXCOORD_1": 1
+					},
+					"meshCompression": ""
+				}
+			],
+			"materials": [
+				"Edificio2_Baked",
+				"AltriProps_Baked",
+				"UlterioriProps_Baked",
+				"Props1",
+				"Props2",
+				"Material.005",
+				"MainBuilding",
+				"Parco_Baked",
+				"Material.004",
+				"Material_2"
+			]
+		},
+		"entities": {
+			"0": {
+				"name": "Sketchfab_model",
+				"parent": -1,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					-90,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					1
+				]
+			},
+			"1": {
+				"name": "root",
+				"parent": 0,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					2
+				]
+			},
+			"2": {
+				"name": "GLTF_SceneRootNode",
+				"parent": 1,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					90,
+					-0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+					3
+				]
+			},
+			"3": {
+				"name": "Edificio2_Baked.005_0",
+				"parent": 2,
+				"position": [
+					54.625,
+					0.153303,
+					-9.16755
+				],
+				"rotation": [
+					180,
+					-9.33467e-06,
+					-90
+				],
+				"scale": [
+					0.00893471,
+					0.0115239,
+					0.00751267
+				],
+				"scaleCompensation": false,
+				"children": [
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10,
+					11,
+					12,
+					13,
+					14
+				]
+			},
+			"4": {
+				"name": "Object_4",
+				"parent": 3,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 0,
+						"materials": [
+							"Edificio2_Baked"
+						]
+					}
+				}
+			},
+			"5": {
+				"name": "Object_5",
+				"parent": 3,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 1,
+						"materials": [
+							"AltriProps_Baked"
+						]
+					}
+				}
+			},
+			"6": {
+				"name": "Object_6",
+				"parent": 3,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 2,
+						"materials": [
+							"UlterioriProps_Baked"
+						]
+					}
+				}
+			},
+			"7": {
+				"name": "Object_7",
+				"parent": 3,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 3,
+						"materials": [
+							"Props1"
+						]
+					}
+				}
+			},
+			"8": {
+				"name": "Object_8",
+				"parent": 3,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 4,
+						"materials": [
+							"Props2"
+						]
+					}
+				}
+			},
+			"9": {
+				"name": "Object_9",
+				"parent": 3,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 5,
+						"materials": [
+							"Material.005"
+						]
+					}
+				}
+			},
+			"10": {
+				"name": "Object_10",
+				"parent": 3,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 6,
+						"materials": [
+							"MainBuilding"
+						]
+					}
+				}
+			},
+			"11": {
+				"name": "Object_11",
+				"parent": 3,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 7,
+						"materials": [
+							"Parco_Baked"
+						]
+					}
+				}
+			},
+			"12": {
+				"name": "Object_12",
+				"parent": 3,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 8,
+						"materials": [
+							"Material.004"
+						]
+					}
+				}
+			},
+			"13": {
+				"name": "Object_13",
+				"parent": 3,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 9,
+						"materials": [
+							"Material.004"
+						]
+					}
+				}
+			},
+			"14": {
+				"name": "Object_14",
+				"parent": 3,
+				"position": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				],
+				"scaleCompensation": false,
+				"children": [
+
+				],
+				"components": {
+					"render": {
+						"id": 10,
+						"materials": [
+							"Material_2"
+						]
+					}
+				}
+			}
+		}
+	}
+}
